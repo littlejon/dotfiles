@@ -6,7 +6,9 @@ alias dcul="docker compose up -d && docker compose logs -f"
 alias ip="ip --color=auto"
 
 alias du1="du -h -d 1"
+alias du1s="du -h -d 1 | sort -h"
 alias sdu1="sudo du -h -d 1"
+alias sdu1s="sudo du -h -d 1 | sort -h"
 
 alias localrc='nano $HOME/.localrc'
 alias aliases='nano $HOME/.aliases'
